@@ -45,4 +45,4 @@ To contribute to the project or deploy it locally, follow the instructions provi
 - SaraTahiri
 - imane-h
 - othmanordaski
-- anwar
+- bahou1 
